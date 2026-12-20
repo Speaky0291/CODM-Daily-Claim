@@ -10,7 +10,7 @@ permissions:
 
 env:
   USERNAME: "7576884936030748673"   # your codm id/username
-  REGION: "nz/codm"             # auto mostly works. if it doesn't then manually try entering your region
+  REGION: "/nz/codm"             # auto mostly works. if it doesn't then manually try entering your region
 
 jobs:
   claim:
